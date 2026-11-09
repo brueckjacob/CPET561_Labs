@@ -1,0 +1,20 @@
+C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity raminfr_be_tb
+-- Compiling architecture tb of raminfr_be_tb
+-- Loading entity raminfr_be
+
+} {} {}} C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity raminfr_be
+-- Compiling architecture rtl of raminfr_be
+
+} {} {}}

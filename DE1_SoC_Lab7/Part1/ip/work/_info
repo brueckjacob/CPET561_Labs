@@ -1,0 +1,93 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip
+Eraminfr_be
+Z1 w1794233740
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd
+Z6 FC:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd
+l0
+L5
+VD7^dl_]VGTWjb2875_WF`1
+!s100 mJ_HIN]CRh=6dLb4]nLS22
+Z7 OV;C;10.5b;63
+32
+Z8 !s110 1794239952
+!i10b 1
+Z9 !s108 1794239952.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd|
+Z11 !s107 C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+Z14 DEx4 work 10 raminfr_be 0 22 D7^dl_]VGTWjb2875_WF`1
+l22
+L16
+VhmnR<j[IN>^?mjCW`Yj=a3
+!s100 GzXF7QoCizIh@DN2jb8mT2
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Eraminfr_be_tb
+Z15 w1794239949
+R2
+R3
+R4
+R0
+Z16 8C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd
+Z17 FC:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd
+l0
+L5
+Vaz_mP?8oaA2El>43J:8:51
+!s100 ^aQ>`BgnNHRXXFJOggc?L2
+R7
+32
+R8
+!i10b 1
+R9
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd|
+Z19 !s107 C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab7/Part1/ip/raminfr_be_tb.vhd|
+!i113 1
+R12
+R13
+Atb
+R14
+R2
+R3
+R4
+DEx4 work 13 raminfr_be_tb 0 22 az_mP?8oaA2El>43J:8:51
+l17
+L8
+Vc]ZULA8m3NM3bDdfzHhlC3
+!s100 03CSYASKE[WEJXd>_n7ma1
+R7
+32
+R8
+!i10b 1
+R9
+R18
+R19
+!i113 1
+R12
+R13
