@@ -1,0 +1,13 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+use IEEE.numeric_std.all;
+
+entity low_pass_filter is
+Port (
+  clk, reset_n    : in  std_logic;
+  filter_en       : in  std_logic;
+  data_in         : in  std_logic_vector(15 downto 0);
+  data_out        : out std_logic_vector(15 downto 0)
+  );
+end low_pass_filter
+
