@@ -1,0 +1,228 @@
+#include <stdio.h>
+#include "io.h"
+#include "system.h"
+#include "alt_types.h"
+#include "sys/alt_irq.h"
+#include "altera_avalon_timer_regs.h"
+
+// Standard embedded type defs
+typedef   signed char   sint8;
+typedef unsigned char   uint8;
+typedef   signed short  sint16;
+typedef unsigned short  uint16;
+typedef   signed long   sint32;
+typedef unsigned long   uint32;
+
+#define MAX_SAMPLES   0x80000
+#define SAMPLE_RATE   48000
+#define FIRST_TIME    1
+#define WAV_PATH      "/mnt/host/piano2.wav"
+
+// Global vars
+volatile uint32 SAMPLE_CNT = 0;
+uint32 CHANNELS = 0;
+volatile int MODE = 0;
+volatile int MODE_CHANGED = 0;
+#ifdef PIN_BASE
+volatile uint16 TOGGLE = 0;
+#endif
+
+//pointers
+volatile uint16* SdramPtr   = (volatile uint16*)NEW_SDRAM_CONTROLLER_0_BASE;
+volatile uint32* AudioPtr   = (volatile uint32*)AUDIO_0_BASE;
+volatile uint16* FilterPtr  = (volatile uint16*)AUDIO_FILTER_IP_0_BASE;
+volatile uint32* SwPtr      = (volatile uint32*)PIO_0_BASE;
+#ifdef PIN_BASE
+volatile uint32* PinPtr     = (volatile uint32*)PIN_BASE;
+#endif
+
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+  #define ISR_ARGS void *context
+#else
+  #define ISR_ARGS void *context, alt_u32 id
+#endif
+
+void set_mode(void)
+{
+  uint32 sw = SwPtr[0];
+  
+  if (sw & 0x1){
+    MODE = 1;
+    FilterPtr[1] = 0;
+  }
+  else if (sw & 0x2){
+    MODE = 2;
+    FilterPtr[1] = 1;
+  }
+  else {
+    MODE = 0;
+  }
+}
+
+// switch interrupt
+void switch_isr(ISR_ARGS)
+{
+  SwPtr[3] = 0xFF;
+  set_mode();
+  MODE_CHANGED = 1;
+}
+
+// Timer interrupt at 48 kHz
+void timer_isr(ISR_ARGS)
+{
+  sint16 left, right, in, out;
+  
+  IOWR_ALTERA_AVALON_TIMER_STATUS(TIMER_0_BASE, 0);
+  
+#ifdef PIN_BASE
+  TOGGLE ^= 1;
+  *PinPtr = TOGGLE;
+#endif
+
+  if (SAMPLE_CNT + CHANNELS <= MAX_SAMPLES)
+  {
+    left = (sint16)SdramPtr[SAMPLE_CNT++];
+    
+    if(CHANNELS == 2)
+    {
+      right = (sint16)SdramPtr[SAMPLE_CNT++];
+      in = (left + right) / 2;
+    }
+    else
+    {
+      in = left;
+    }
+    
+    if (MODE == 0)
+    {
+      out = in;
+    }
+    else
+    {
+      FilterPtr[0] = (uint16)in;
+      out = (sint16)FilterPtr[0];
+    }
+    
+    AudioPtr[3] = (uint16)out;
+    AudioPtr[2] = (uint16)out;
+  }
+  else
+  {
+    SAMPLE_CNT = 0;
+  }
+}
+
+void read_file(void)
+{
+  uint8  ChunkID[4], Format[4], Subchunk1ID[4], Subchunk2ID[4];
+	uint32 ChunkSize, Subchunk1Size, SampleRate, ByteRate, Subchunk2Size;
+	uint16 AudioFormat, NumChannels, BlockAlign, BitsPerSample;
+	uint16 Data;
+	FILE* fp;
+	uint32 i = 0;
+  
+  fp = fopen(WAV_PATH, "rb");
+  
+  if(fp == NULL)
+  {
+    printf("error, no file open\n");
+    return;
+  }
+  
+  printf("file opened.\n");
+  fread(ChunkID, 1, 4, fp);
+  fread(&ChunkSize, 4, 1, fp);
+  fread(Format, 1, 4, fp);
+  fread(Subchunk1ID, 1, 4, fp);
+  fread(&Subchunk1Size, 4, 1, fp);
+  fread(&AudioFormat, 2, 1, fp);
+  fread(&NumChannels, 2, 1, fp);
+  fread(&SampleRate, 4, 1, fp);
+  fread(&ByteRate, 4, 1, fp);
+  fread(&BlockAlign, 2, 1, fp);
+  fread(&BitsPerSample, 2, 1, fp);
+  fread(Subchunk2ID, 1, 4, fp);
+  fread(&Subchunk2Size, 4, 1, fp);
+  
+  CHANNELS = NumChannels;
+  printf("%u channel(s). %lu Hz, %u-bit\n");
+  
+  while (i < MAX_SAMPLES)
+  {
+    if (fread(&Data, 2, 1, fp) != 1)
+      break;
+    SdramPtr[i++] = Data;
+  }
+  while (i < MAX_SAMPLES)
+  {
+    SdramPtr[i++] = 0;
+  }
+  
+  fclose(fp);
+  printf("file read\n");
+}
+
+int main(void)
+{
+  alt_u32 period;
+  
+  printf("Lab 9 Audio Filter Running.\n");
+  
+#if (FIRST_TIME)
+  read_file();
+#else
+  CHANNLES = 2;
+#endif
+  if (CHANNELS == 0)
+    return 1;
+  
+  SwPtr[3] = 0xFF;
+  SwPtr[2] = 0x3;
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+  alt_ic_isr_register(PIO_0_IRQ_INTERRUPT_CONTROLLER_ID, PIO_0_IRQ, switch_isr, 0, 0);
+#else
+  alt_irq_register(PIO_0_IRQ, 0, switch_isr);
+#endif
+
+  set_mode();
+  MODE_CHANGED = 1;
+  
+  AudioPtr[0] = 0x8;
+  AudioPtr[0] = 0x0;
+  
+#ifdef ALT_ENHANCED_INTERRUPT_API_PRESENT
+  alt_ic_isr_register(TIMER_0_IRQ_INTERRUPT_CONTROLLER_ID, TIMER_0_IRQ, timer_isr, 0, 0);
+#else
+  alt_irq_register(TIMER_0_IRQ, 0, timer_isr);
+#endif
+
+  period = TIMER_0_FREQ / SAMPLE_RATE - 1;
+  IOWR_ALTERA_AVALON_TIMER_PERIODL(TIMER_0_BASE, period & 0xFFFF);
+	IOWR_ALTERA_AVALON_TIMER_PERIODH(TIMER_0_BASE, period >> 16);
+	IOWR_ALTERA_AVALON_TIMER_CONTROL(TIMER_0_BASE,
+	      ALTERA_AVALON_TIMER_CONTROL_ITO_MSK  |
+	      ALTERA_AVALON_TIMER_CONTROL_CONT_MSK |
+	      ALTERA_AVALON_TIMER_CONTROL_START_MSK);
+        
+  while(1)
+  {
+    if (MODE_CHANGED)
+    {
+      MODE_CHANGED = 0;
+      if (MODE == 1)
+      {
+        printf("Low pass\n");
+      }
+      else if (MODE == 2)
+      {
+        printf("High pass\n");
+      }
+      else
+      {
+        printf("No filter\n");
+      }
+    }
+  }
+  
+  return 0;
+}

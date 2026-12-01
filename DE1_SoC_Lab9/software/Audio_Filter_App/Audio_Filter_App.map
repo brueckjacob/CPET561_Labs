@@ -1,0 +1,1092 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                              obj/default/lab9_audio_filter.o (printf)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+                              obj/default/lab9_audio_filter.o (puts)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o) (strlen)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (___vfprintf_internal_r)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (__sfvwrite_small_dev)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (_impure_ptr)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o) (_write_r)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o) (errno)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o) (__udivsi3)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o) (__mulsi3)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+                              obj/default/lab9_audio_filter.o (close)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o) (alt_fd_list)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o) (alt_errno)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+                              obj/default/lab9_audio_filter.o (alt_ic_isr_register)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o) (alt_iic_isr_register)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq_entry)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o) (alt_irq_active)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+                              ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o (alt_load)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+                              ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o (alt_main)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+                              obj/default/lab9_audio_filter.o (open)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+                              obj/default/lab9_audio_filter.o (read)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o) (alt_release_fd)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+                              c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o) (write)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o) (alt_irq_init)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_avalon_jtag_uart_read_fd)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_read)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_write)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_avalon_timer_sc_init)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_hostfs_open)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o) (alt_dcache_flush_all)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_llist_insert)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o) (alt_exception)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o) (alt_find_dev)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o) (alt_find_file)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_fs_reg)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o) (alt_get_fd)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o) (alt_icache_flush_all)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o) (alt_instruction_exception_entry)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o) (alt_io_redirect)
+../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o) (_alt_tick_rate)
+../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_nios2_gen2_irq_init)
+c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                              ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o) (memcmp)
+
+Allocating common symbols
+Common symbol       size              file
+
+alt_irq             0x100             ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+errno               0x4               c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+new_sdram_controller_0 0x0000000000000000 0x0000000004000000
+reset            0x0000000004010000 0x0000000000000020
+onchip_memory2_1 0x0000000004010020 0x000000000000ffe0
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+LOAD obj/default/lab9_audio_filter.o
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libstdc++.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libm.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+START GROUP
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+LOAD ../Audio_Filter_App_bsp/\libhal_bsp.a
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libm.a
+END GROUP
+LOAD c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a
+                0x0000000000000000                __alt_mem_new_sdram_controller_0 = 0x0
+                0x0000000004010000                __alt_mem_onchip_memory2_1 = 0x4010000
+
+.entry          0x0000000004010000       0x20
+ *(.entry)
+ .entry         0x0000000004010000       0x20 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+                0x0000000004010000                __reset
+                0x000000000401000c                _exit
+
+.exceptions     0x0000000004010020      0x210
+                0x0000000004010020                PROVIDE (__ram_exceptions_start, ABSOLUTE (.))
+                0x0000000004010020                . = ALIGN (0x20)
+ *(.irq)
+ *(.exceptions.entry.label)
+ .exceptions.entry.label
+                0x0000000004010020        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                0x0000000004010020                alt_irq_entry
+ .exceptions.entry.label
+                0x0000000004010020        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                0x0000000004010020                alt_exception
+ *(.exceptions.entry.user)
+ *(.exceptions.entry.ecc_fatal)
+ *(.exceptions.entry)
+ .exceptions.entry
+                0x0000000004010020       0x54 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.irqtest.user)
+ *(.exceptions.irqtest)
+ .exceptions.irqtest
+                0x0000000004010074       0x10 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqhandler.user)
+ *(.exceptions.irqhandler)
+ .exceptions.irqhandler
+                0x0000000004010084        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqreturn.user)
+ *(.exceptions.irqreturn)
+ .exceptions.irqreturn
+                0x0000000004010088        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.label)
+ .exceptions.notirq.label
+                0x000000000401008c        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.user)
+ *(.exceptions.notirq)
+ .exceptions.notirq
+                0x000000000401008c        0x8 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.soft.user)
+ *(.exceptions.soft)
+ *(.exceptions.unknown.user)
+ *(.exceptions.unknown)
+ .exceptions.unknown
+                0x0000000004010094       0x14 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.label)
+ .exceptions.exit.label
+                0x00000000040100a8        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .exceptions.exit.label
+                0x00000000040100a8        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.user)
+ *(.exceptions.exit)
+ .exceptions.exit
+                0x00000000040100a8       0x54 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions)
+ .exceptions    0x00000000040100fc       0xd4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x00000000040100fc                alt_irq_handler
+ .exceptions    0x00000000040101d0       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x00000000040101d0                alt_instruction_exception_entry
+                0x0000000004010230                PROVIDE (__ram_exceptions_end, ABSOLUTE (.))
+                0x0000000004010020                PROVIDE (__flash_exceptions_start, LOADADDR (.exceptions))
+
+.text           0x0000000004010230     0x299c
+                [!provide]                        PROVIDE (stext, ABSOLUTE (.))
+ *(.interp)
+ *(.hash)
+ *(.dynsym)
+ *(.dynstr)
+ *(.gnu.version)
+ *(.gnu.version_d)
+ *(.gnu.version_r)
+ *(.rel.init)
+ *(.rela.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rela.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rela.ctors)
+ *(.rel.dtors)
+ *(.rela.dtors)
+ *(.rel.got)
+ *(.rela.got)
+ *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*)
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+ *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*)
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+ *(.rel.sdata2 .rel.sdata2.* .rel.gnu.linkonce.s2.*)
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+ *(.rel.sbss2 .rel.sbss2.* .rel.gnu.linkonce.sb2.*)
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.rel.dyn)
+ *(.init)
+ *(.plt)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x0000000004010230       0x3c ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+                0x0000000004010230                _start
+ .text          0x000000000401026c      0x34c obj/default/lab9_audio_filter.o
+                0x000000000401026c                set_mode
+                0x00000000040102d0                timer_isr
+                0x00000000040103e8                read_file
+ .text.startup  0x00000000040105b8       0xf4 obj/default/lab9_audio_filter.o
+                0x00000000040105b8                main
+ .text          0x00000000040106ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .text._printf_r
+                0x00000000040106ac       0x3c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                0x00000000040106ac                _printf_r
+ .text.printf   0x00000000040106e8       0x4c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                0x00000000040106e8                printf
+ .text          0x0000000004010734        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .text._puts_r  0x0000000004010734       0x80 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+                0x0000000004010734                _puts_r
+ .text.puts     0x00000000040107b4       0x14 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+                0x00000000040107b4                puts
+ .text          0x00000000040107c8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .text.strlen   0x00000000040107c8       0x1c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                0x00000000040107c8                strlen
+ .text          0x00000000040107e4        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .text.print_repeat
+                0x00000000040107e4       0x6c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .text.___vfprintf_internal_r
+                0x0000000004010850      0x52c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                0x0000000004010850                ___vfprintf_internal_r
+ .text.__vfprintf_internal
+                0x0000000004010d7c       0x1c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                0x0000000004010d7c                __vfprintf_internal
+ .text          0x0000000004010d98        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .text.__sfvwrite_small_dev
+                0x0000000004010d98       0xb8 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                0x0000000004010d98                __sfvwrite_small_dev
+ .text          0x0000000004010e50        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .text          0x0000000004010e50        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .text._write_r
+                0x0000000004010e50       0x58 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                0x0000000004010e50                _write_r
+ .text          0x0000000004010ea8        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .text          0x0000000004010ea8      0x1b4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                0x0000000004010ea8                __divsi3
+                0x0000000004010f2c                __modsi3
+                0x0000000004010fa0                __udivsi3
+                0x0000000004011004                __umodsi3
+ .text          0x000000000401105c       0x28 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                0x000000000401105c                __mulsi3
+ .text          0x0000000004011084      0x114 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+                0x00000000040110c0                close
+ .text          0x0000000004011198       0x2c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .text          0x00000000040111c4        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .text          0x00000000040111c4      0x1b0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+                0x00000000040111c4                alt_ic_isr_register
+                0x0000000004011214                alt_ic_irq_enable
+                0x000000000401129c                alt_ic_irq_disable
+                0x0000000004011328                alt_ic_irq_enabled
+ .text          0x0000000004011374       0xf0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                0x0000000004011374                alt_iic_isr_register
+ .text          0x0000000004011464        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .text          0x0000000004011464        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .text          0x0000000004011464        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .text          0x0000000004011464       0xec ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+                0x00000000040114cc                alt_load
+ .text          0x0000000004011550       0x70 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+                0x0000000004011550                alt_main
+ .text          0x00000000040115c0      0x284 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+                0x00000000040116e8                open
+ .text          0x0000000004011844      0x140 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+                0x0000000004011880                read
+ .text          0x0000000004011984       0x84 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+                0x0000000004011984                alt_release_fd
+ .text          0x0000000004011a08      0x13c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+                0x0000000004011a44                write
+ .text          0x0000000004011b44       0xe0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x0000000004011b78                alt_irq_init
+                0x0000000004011bb0                alt_sys_init
+ .text          0x0000000004011c24       0xc0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                0x0000000004011c24                altera_avalon_jtag_uart_read_fd
+                0x0000000004011c84                altera_avalon_jtag_uart_write_fd
+ .text          0x0000000004011ce4       0xec ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                0x0000000004011ce4                altera_avalon_jtag_uart_read
+ .text          0x0000000004011dd0       0x94 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                0x0000000004011dd0                altera_avalon_jtag_uart_write
+ .text          0x0000000004011e64       0xf4 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                0x0000000004011edc                alt_avalon_timer_sc_init
+ .text          0x0000000004011f58      0x484 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+                0x0000000004011f58                alt_hostfs_open
+                0x0000000004012074                alt_hostfs_close
+                0x00000000040120b8                alt_hostfs_read
+                0x0000000004012124                alt_hostfs_write
+                0x0000000004012190                alt_hostfs_seek
+                0x00000000040121f8                alt_hostfs_fstat
+ .text          0x00000000040123dc       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                0x00000000040123dc                alt_dcache_flush_all
+ .text          0x00000000040123fc       0xe0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                0x0000000004012438                alt_dev_llist_insert
+ .text          0x00000000040124dc        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .text          0x00000000040124dc       0x90 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+                0x00000000040124dc                alt_find_dev
+ .text          0x000000000401256c      0x108 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+                0x000000000401256c                alt_find_file
+ .text          0x0000000004012674       0x80 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+                0x0000000004012674                alt_fs_reg
+ .text          0x00000000040126f4       0xc4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+                0x00000000040126f4                alt_get_fd
+ .text          0x00000000040127b8       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                0x00000000040127b8                alt_icache_flush_all
+ .text          0x00000000040127d8       0x9c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x00000000040127d8                alt_exception_cause_generated_bad_addr
+ .text          0x0000000004012874      0x160 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                0x0000000004012958                alt_io_redirect
+ .text          0x00000000040129d4      0x1a4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+                0x00000000040129d4                alt_alarm_stop
+                0x0000000004012a70                alt_tick
+ .text          0x0000000004012b78       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                0x0000000004012b78                altera_nios2_gen2_irq_init
+ .text          0x0000000004012b9c        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .text.memcmp   0x0000000004012b9c       0x30 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                0x0000000004012b9c                memcmp
+ *(.gnu.warning.*)
+ *(.fini)
+                [!provide]                        PROVIDE (__etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (_etext, ABSOLUTE (.))
+                [!provide]                        PROVIDE (etext, ABSOLUTE (.))
+ *(.eh_frame_hdr)
+                0x0000000004012bcc                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__preinit_array_start, ABSOLUTE (.))
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__init_array_start, ABSOLUTE (.))
+ *(.init_array)
+                [!provide]                        PROVIDE (__init_array_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__fini_array_start, ABSOLUTE (.))
+ *(.fini_array)
+                [!provide]                        PROVIDE (__fini_array_end, ABSOLUTE (.))
+ *(.eh_frame)
+ *(.gcc_except_table .gcc_except_table.*)
+ *(.dynamic)
+                [!provide]                        PROVIDE (__CTOR_LIST__, ABSOLUTE (.))
+ *(.ctors)
+ *(SORT(.ctors.*))
+                [!provide]                        PROVIDE (__CTOR_END__, ABSOLUTE (.))
+                [!provide]                        PROVIDE (__DTOR_LIST__, ABSOLUTE (.))
+ *(.dtors)
+ *(SORT(.dtors.*))
+                [!provide]                        PROVIDE (__DTOR_END__, ABSOLUTE (.))
+ *(.jcr)
+                0x0000000004012bcc                . = ALIGN (0x4)
+
+.rodata         0x0000000004012bcc      0x120
+                0x0000000004012bcc                PROVIDE (__ram_rodata_start, ABSOLUTE (.))
+                0x0000000004012bcc                . = ALIGN (0x4)
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.str1.4
+                0x0000000004012bcc       0xaa obj/default/lab9_audio_filter.o
+ *fill*         0x0000000004012c76        0x2 
+ .rodata.str1.4
+                0x0000000004012c78        0x4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+                                          0x2 (size before relaxing)
+ .rodata        0x0000000004012c7c        0xa ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ *fill*         0x0000000004012c86        0x2 
+ .rodata        0x0000000004012c88       0x11 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ *fill*         0x0000000004012c99        0x3 
+ .rodata        0x0000000004012c9c       0x4d ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ *(.rodata1)
+                0x0000000004012cec                . = ALIGN (0x4)
+ *fill*         0x0000000004012ce9        0x3 
+                0x0000000004012cec                PROVIDE (__ram_rodata_end, ABSOLUTE (.))
+                0x0000000004012bcc                PROVIDE (__flash_rodata_start, LOADADDR (.rodata))
+
+.rwdata         0x0000000004012cec      0x3c4 load address 0x00000000040130b0
+                0x0000000004012cec                PROVIDE (__ram_rwdata_start, ABSOLUTE (.))
+                0x0000000004012cec                . = ALIGN (0x4)
+ *(.got.plt)
+ *(.got)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0000000004012cec        0x0 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .data          0x0000000004012cec        0x0 obj/default/lab9_audio_filter.o
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .data          0x0000000004012cec        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .data.impure_data
+                0x0000000004012cec       0xe0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .data          0x0000000004012dcc        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .data          0x0000000004012dcc        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .data          0x0000000004012dcc        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .data          0x0000000004012dcc        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .data          0x0000000004012dcc        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .data          0x0000000004012dcc      0x1a8 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+                0x0000000004012dcc                alt_dev_null
+                0x0000000004012df4                alt_fd_list
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .data          0x0000000004012f74        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .data          0x0000000004012f74       0xb4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .data          0x0000000004013028        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .data          0x0000000004013028        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                0x000000000401b028                _gp = ABSOLUTE ((. + 0x8000))
+                [!provide]                        PROVIDE (gp, _gp)
+ *(.rwdata .rwdata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x0000000004013028       0x14 obj/default/lab9_audio_filter.o
+                0x0000000004013028                PinPtr
+                0x000000000401302c                SwPtr
+                0x0000000004013030                FilterPtr
+                0x0000000004013034                AudioPtr
+                0x0000000004013038                MODE
+ .sdata._global_impure_ptr
+                0x000000000401303c        0x4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                0x000000000401303c                _global_impure_ptr
+ .sdata._impure_ptr
+                0x0000000004013040        0x4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                0x0000000004013040                _impure_ptr
+ .sdata         0x0000000004013044       0x14 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+                0x0000000004013044                alt_fs_list
+                0x000000000401304c                alt_dev_list
+                0x0000000004013054                alt_max_fd
+ .sdata         0x0000000004013058        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+                0x0000000004013058                alt_errno
+ .sdata         0x000000000401305c        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x000000000401305c                alt_priority_mask
+ .sdata         0x0000000004013060       0x46 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ *fill*         0x00000000040130a6        0x2 
+ .sdata         0x00000000040130a8        0x8 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+                0x00000000040130a8                alt_alarm_list
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x00000000040130b0                . = ALIGN (0x4)
+                0x00000000040130b0                _edata = ABSOLUTE (.)
+                [!provide]                        PROVIDE (edata, ABSOLUTE (.))
+                0x00000000040130b0                PROVIDE (__ram_rwdata_end, ABSOLUTE (.))
+                0x00000000040130b0                PROVIDE (__flash_rwdata_start, LOADADDR (.rwdata))
+
+.bss            0x0000000004013474      0x138
+                0x0000000004013474                __bss_start = ABSOLUTE (.)
+                [!provide]                        PROVIDE (__sbss_start, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_start, ABSOLUTE (.))
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x0000000004013474       0x18 obj/default/lab9_audio_filter.o
+                0x0000000004013478                SdramPtr
+                0x000000000401347c                TOGGLE
+                0x0000000004013480                MODE_CHANGED
+                0x0000000004013484                CHANNELS
+                0x0000000004013488                SAMPLE_CNT
+ .sbss          0x000000000401348c        0x4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                0x000000000401348c                errno
+ .sbss          0x0000000004013490        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x0000000004013490                alt_irq_active
+ .sbss          0x0000000004013494        0xc ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+                0x0000000004013494                alt_argc
+                0x0000000004013498                alt_argv
+                0x000000000401349c                alt_envp
+ .sbss          0x00000000040134a0        0x4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                0x00000000040134a0                alt_instruction_exception_handler
+ .sbss          0x00000000040134a4        0x8 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+                0x00000000040134a4                _alt_tick_rate
+                0x00000000040134a8                _alt_nticks
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.scommon)
+                [!provide]                        PROVIDE (__sbss_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (___sbss_end, ABSOLUTE (.))
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .bss           0x00000000040134ac        0x0 obj/default/lab9_audio_filter.o
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .bss           0x00000000040134ac        0x0 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .bss           0x00000000040134ac        0x0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ *(COMMON)
+ COMMON         0x00000000040134ac      0x100 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x00000000040134ac                alt_irq
+                0x00000000040135ac                . = ALIGN (0x4)
+                0x00000000040135ac                __bss_end = ABSOLUTE (.)
+
+.new_sdram_controller_0
+                0x0000000000000000        0x0 load address 0x00000000040135ac
+                [!provide]                        PROVIDE (_alt_partition_new_sdram_controller_0_start, ABSOLUTE (.))
+ *(.new_sdram_controller_0 .new_sdram_controller_0. new_sdram_controller_0.*)
+                0x0000000000000000                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_alt_partition_new_sdram_controller_0_end, ABSOLUTE (.))
+                [!provide]                        PROVIDE (_alt_partition_new_sdram_controller_0_load_addr, LOADADDR (.new_sdram_controller_0))
+
+.onchip_memory2_1
+                0x00000000040135ac        0x0
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_1_start, ABSOLUTE (.))
+ *(.onchip_memory2_1 .onchip_memory2_1. onchip_memory2_1.*)
+                0x00000000040135ac                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_1_end, ABSOLUTE (.))
+                0x00000000040135ac                _end = ABSOLUTE (.)
+                0x00000000040135ac                end = ABSOLUTE (.)
+                0x00000000040135ac                __alt_stack_base = ABSOLUTE (.)
+                [!provide]                        PROVIDE (_alt_partition_onchip_memory2_1_load_addr, LOADADDR (.onchip_memory2_1))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x23
+ *(.comment)
+ .comment       0x0000000000000000       0x23 obj/default/lab9_audio_filter.o
+                                         0x24 (size before relaxing)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .comment       0x0000000000000023       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .comment       0x0000000000000023       0x24 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x5e0
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x28 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .debug_aranges
+                0x0000000000000028       0x28 obj/default/lab9_audio_filter.o
+ .debug_aranges
+                0x0000000000000050       0x28 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_aranges
+                0x0000000000000078       0x28 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_aranges
+                0x00000000000000a0       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_aranges
+                0x00000000000000c0       0x30 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_aranges
+                0x00000000000000f0       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_aranges
+                0x0000000000000110       0x18 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_aranges
+                0x0000000000000128       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_aranges
+                0x0000000000000148       0x18 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_aranges
+                0x0000000000000160       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_aranges
+                0x0000000000000180       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_aranges
+                0x00000000000001a0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_aranges
+                0x00000000000001c0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_aranges
+                0x00000000000001e0       0x18 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_aranges
+                0x00000000000001f8       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_aranges
+                0x0000000000000218       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_aranges
+                0x0000000000000238       0x30 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_aranges
+                0x0000000000000268       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_aranges
+                0x0000000000000288       0x18 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_aranges
+                0x00000000000002a0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_aranges
+                0x00000000000002c0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_aranges
+                0x00000000000002e0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_aranges
+                0x0000000000000300       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_aranges
+                0x0000000000000320       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_aranges
+                0x0000000000000340       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_aranges
+                0x0000000000000360       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_aranges
+                0x0000000000000380       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_aranges
+                0x00000000000003a0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_aranges
+                0x00000000000003c0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_aranges
+                0x00000000000003e0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_aranges
+                0x0000000000000400       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .debug_aranges
+                0x0000000000000420       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_aranges
+                0x0000000000000440       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_aranges
+                0x0000000000000460       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_aranges
+                0x0000000000000498       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_aranges
+                0x00000000000004b8       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_aranges
+                0x00000000000004d8       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .debug_aranges
+                0x00000000000004f8       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_aranges
+                0x0000000000000518       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_aranges
+                0x0000000000000538       0x28 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_aranges
+                0x0000000000000560       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_aranges
+                0x0000000000000580       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_aranges
+                0x00000000000005a0       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_aranges
+                0x00000000000005c0       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x8a32
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000       0x85 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .debug_info    0x0000000000000085      0x67c obj/default/lab9_audio_filter.o
+ .debug_info    0x0000000000000701      0x699 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_info    0x0000000000000d9a      0x66d c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_info    0x0000000000001407       0xc9 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_info    0x00000000000014d0      0xb2b c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_info    0x0000000000001ffb      0x62b c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_info    0x0000000000002626      0x5a9 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_info    0x0000000000002bcf      0x630 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_info    0x00000000000031ff       0x8a c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_info    0x0000000000003289      0x2c6 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_info    0x000000000000354f       0xb4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_info    0x0000000000003603      0x321 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_info    0x0000000000003924      0x49c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_info    0x0000000000003dc0       0xa6 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_info    0x0000000000003e66      0x350 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_info    0x00000000000041b6      0x1ef ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_info    0x00000000000043a5       0x8e ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_info    0x0000000000004433      0x187 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_info    0x00000000000045ba       0x88 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_info    0x0000000000004642      0x145 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_info    0x0000000000004787      0x11e ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_info    0x00000000000048a5      0x3bb ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_info    0x0000000000004c60      0x4b0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_info    0x0000000000005110      0x2b0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_info    0x00000000000053c0      0x4b7 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_info    0x0000000000005877      0x4f6 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_info    0x0000000000005d6d      0x3a7 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_info    0x0000000000006114      0x1b2 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_info    0x00000000000062c6      0x195 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_info    0x000000000000645b      0x226 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_info    0x0000000000006681      0x9c4 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .debug_info    0x0000000000007045       0x92 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_info    0x00000000000070d7      0x1a9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_info    0x0000000000007280       0x94 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_info    0x0000000000007314      0x2e9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_info    0x00000000000075fd      0x2e6 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_info    0x00000000000078e3      0x302 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .debug_info    0x0000000000007be5      0x310 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_info    0x0000000000007ef5       0x92 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_info    0x0000000000007f87      0x1e7 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_info    0x000000000000816e      0x4a5 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_info    0x0000000000008613      0x299 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_info    0x00000000000088ac       0x92 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_info    0x000000000000893e       0xf4 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_abbrev   0x0000000000000000     0x2bd2
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000       0x12 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .debug_abbrev  0x0000000000000012      0x145 obj/default/lab9_audio_filter.o
+ .debug_abbrev  0x0000000000000157      0x1ee c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_abbrev  0x0000000000000345      0x1d6 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_abbrev  0x000000000000051b       0x7f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_abbrev  0x000000000000059a      0x2a1 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_abbrev  0x000000000000083b      0x1bc c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_abbrev  0x00000000000009f7      0x14a c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000000b41      0x1a6 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_abbrev  0x0000000000000ce7       0x37 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_abbrev  0x0000000000000d1e      0x10e c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_abbrev  0x0000000000000e2c       0x6f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_abbrev  0x0000000000000e9b      0x11f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_abbrev  0x0000000000000fba       0xd9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_abbrev  0x0000000000001093       0x5a ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_abbrev  0x00000000000010ed      0x163 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_abbrev  0x0000000000001250      0x169 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_abbrev  0x00000000000013b9       0x12 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_abbrev  0x00000000000013cb      0x122 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_abbrev  0x00000000000014ed       0x40 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_abbrev  0x000000000000152d       0x9f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_abbrev  0x00000000000015cc       0xa9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_abbrev  0x0000000000001675      0x148 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_abbrev  0x00000000000017bd      0x12e ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_abbrev  0x00000000000018eb       0xde ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_abbrev  0x00000000000019c9      0x133 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_abbrev  0x0000000000001afc      0x16f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_abbrev  0x0000000000001c6b       0xf7 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_abbrev  0x0000000000001d62       0xd5 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_abbrev  0x0000000000001e37       0xd5 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_abbrev  0x0000000000001f0c      0x155 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_abbrev  0x0000000000002061      0x1c7 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .debug_abbrev  0x0000000000002228       0x42 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_abbrev  0x000000000000226a      0x114 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_abbrev  0x000000000000237e       0x12 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_abbrev  0x0000000000002390       0xf0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_abbrev  0x0000000000002480       0xf0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_abbrev  0x0000000000002570      0x108 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .debug_abbrev  0x0000000000002678      0x10d ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_abbrev  0x0000000000002785       0x42 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_abbrev  0x00000000000027c7       0xdc ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_abbrev  0x00000000000028a3      0x114 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_abbrev  0x00000000000029b7      0x15a ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_abbrev  0x0000000000002b11       0x42 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_abbrev  0x0000000000002b53       0x7f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_line     0x0000000000000000     0x309c
+ *(.debug_line)
+ .debug_line    0x0000000000000000       0x66 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .debug_line    0x0000000000000066      0x22d obj/default/lab9_audio_filter.o
+ .debug_line    0x0000000000000293      0x203 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_line    0x0000000000000496      0x206 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_line    0x000000000000069c      0x15c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_line    0x00000000000007f8      0x351 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_line    0x0000000000000b49      0x1f0 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_line    0x0000000000000d39      0x156 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_line    0x0000000000000e8f      0x1ed c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_line    0x000000000000107c       0x5f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_line    0x00000000000010db      0x105 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_line    0x00000000000011e0       0x80 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_line    0x0000000000001260      0x165 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_line    0x00000000000013c5       0xf8 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_line    0x00000000000014bd       0x51 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_line    0x000000000000150e       0xeb ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_line    0x00000000000015f9       0xdb ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_line    0x00000000000016d4       0x6b ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_line    0x000000000000173f       0xaa ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_line    0x00000000000017e9       0x50 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_line    0x0000000000001839       0x8e ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_line    0x00000000000018c7       0x9d ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_line    0x0000000000001964      0x12b ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_line    0x0000000000001a8f      0x1dc ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_line    0x0000000000001c6b       0xb0 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_line    0x0000000000001d1b      0x1db ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_line    0x0000000000001ef6      0x1a1 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_line    0x0000000000002097      0x112 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_line    0x00000000000021a9       0xfd ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_line    0x00000000000022a6       0xf4 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_line    0x000000000000239a       0xfd ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_line    0x0000000000002497      0x233 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .debug_line    0x00000000000026ca       0x51 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_line    0x000000000000271b       0xcf ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_line    0x00000000000027ea       0xb3 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_line    0x000000000000289d       0xb5 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_line    0x0000000000002952       0xd1 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_line    0x0000000000002a23       0xb5 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .debug_line    0x0000000000002ad8       0xd7 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_line    0x0000000000002baf       0x4f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_line    0x0000000000002bfe       0xb9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_line    0x0000000000002cb7      0x135 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_line    0x0000000000002dec       0xff ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_line    0x0000000000002eeb       0x51 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_line    0x0000000000002f3c      0x160 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_frame    0x0000000000000000      0xc54
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0xa4 obj/default/lab9_audio_filter.o
+ .debug_frame   0x00000000000000a4       0x48 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_frame   0x00000000000000ec       0x48 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_frame   0x0000000000000134       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_frame   0x0000000000000154       0x8c c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_frame   0x00000000000001e0       0x58 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_frame   0x0000000000000238       0x38 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_frame   0x0000000000000270       0x50 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_frame   0x00000000000002c0       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_frame   0x00000000000002e0       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_frame   0x0000000000000340       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_frame   0x0000000000000374       0xa4 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_frame   0x0000000000000418       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_frame   0x0000000000000450       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_frame   0x0000000000000488       0x5c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_frame   0x00000000000004e4       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_frame   0x000000000000051c       0x8c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_frame   0x00000000000005a8       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_frame   0x0000000000000608       0x3c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_frame   0x0000000000000644       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_frame   0x00000000000006a4       0x88 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_frame   0x000000000000072c       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_frame   0x000000000000078c       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_frame   0x00000000000007c0       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_frame   0x00000000000007f4       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_frame   0x0000000000000854       0xe8 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+ .debug_frame   0x000000000000093c       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_frame   0x0000000000000970       0x60 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_frame   0x00000000000009d0       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_frame   0x0000000000000a08       0x38 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_frame   0x0000000000000a40       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+ .debug_frame   0x0000000000000a74       0x3c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_frame   0x0000000000000ab0       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_frame   0x0000000000000ae4       0x5c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_frame   0x0000000000000b40       0x64 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_frame   0x0000000000000ba4       0x5c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_frame   0x0000000000000c00       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+ .debug_frame   0x0000000000000c34       0x20 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_str      0x0000000000000000     0x1ed9
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x284 obj/default/lab9_audio_filter.o
+                                        0x2eb (size before relaxing)
+ .debug_str     0x0000000000000284      0x422 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                                        0x504 (size before relaxing)
+ .debug_str     0x00000000000006a6       0x57 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+                                        0x4cd (size before relaxing)
+ .debug_str     0x00000000000006fd       0xd2 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                                        0x1e5 (size before relaxing)
+ .debug_str     0x00000000000007cf      0x1f8 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                                        0x67f (size before relaxing)
+ .debug_str     0x00000000000009c7       0x63 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                                        0x4d4 (size before relaxing)
+ .debug_str     0x0000000000000a2a       0xef c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                                        0x4be (size before relaxing)
+ .debug_str     0x0000000000000b19       0x45 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                                        0x4b8 (size before relaxing)
+ .debug_str     0x0000000000000b5e       0x3f c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                                        0x1d8 (size before relaxing)
+ .debug_str     0x0000000000000b9d      0x187 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                                        0x1d2 (size before relaxing)
+ .debug_str     0x0000000000000d24       0x40 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+                                        0x193 (size before relaxing)
+ .debug_str     0x0000000000000d64      0x14b ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_close.o)
+                                        0x222 (size before relaxing)
+ .debug_str     0x0000000000000eaf       0xb3 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev.o)
+                                        0x31c (size before relaxing)
+ .debug_str     0x0000000000000f62       0x14 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_errno.o)
+                                        0x15c (size before relaxing)
+ .debug_str     0x0000000000000f76       0xe7 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic.o)
+                                        0x255 (size before relaxing)
+ .debug_str     0x000000000000105d       0x4c ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                                        0x1ff (size before relaxing)
+ .debug_str     0x00000000000010a9       0x3a ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                                        0x1ae (size before relaxing)
+ .debug_str     0x00000000000010e3       0x17 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                                        0x151 (size before relaxing)
+ .debug_str     0x00000000000010fa       0xe9 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_load.o)
+                                        0x229 (size before relaxing)
+ .debug_str     0x00000000000011e3       0x44 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_main.o)
+                                        0x1ad (size before relaxing)
+ .debug_str     0x0000000000001227       0x2f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_open.o)
+                                        0x262 (size before relaxing)
+ .debug_str     0x0000000000001256       0x13 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_read.o)
+                                        0x30e (size before relaxing)
+ .debug_str     0x0000000000001269       0x28 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_release_fd.o)
+                                        0x1ea (size before relaxing)
+ .debug_str     0x0000000000001291       0x14 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_write.o)
+                                        0x30f (size before relaxing)
+ .debug_str     0x00000000000012a5      0x25f ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_sys_init.o)
+                                        0x456 (size before relaxing)
+ .debug_str     0x0000000000001504       0x77 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                                        0x2ec (size before relaxing)
+ .debug_str     0x000000000000157b       0x48 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                                        0x236 (size before relaxing)
+ .debug_str     0x00000000000015c3       0x4a ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                                        0x22c (size before relaxing)
+ .debug_str     0x000000000000160d       0x7f ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                                        0x262 (size before relaxing)
+ .debug_str     0x000000000000168c      0x12e ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_hostfs.o)
+                                        0x451 (size before relaxing)
+ .debug_str     0x00000000000017ba       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                                        0x16c (size before relaxing)
+ .debug_str     0x00000000000017ee       0x45 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                                        0x1e3 (size before relaxing)
+ .debug_str     0x0000000000001833       0x24 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_dev.o)
+                                        0x203 (size before relaxing)
+ .debug_str     0x0000000000001857       0x26 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_find_file.o)
+                                        0x211 (size before relaxing)
+ .debug_str     0x000000000000187d       0x20 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_fs_reg.o)
+                                        0x220 (size before relaxing)
+ .debug_str     0x000000000000189d       0x30 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_get_fd.o)
+                                        0x233 (size before relaxing)
+ .debug_str     0x00000000000018cd       0x34 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                                        0x16c (size before relaxing)
+ .debug_str     0x0000000000001901      0x48b ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+                                        0x5b7 (size before relaxing)
+ .debug_str     0x0000000000001d8c       0x56 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                                        0x32d (size before relaxing)
+ .debug_str     0x0000000000001de2       0x78 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_tick.o)
+                                        0x269 (size before relaxing)
+ .debug_str     0x0000000000001e5a       0x3b ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_nios2_gen2_irq.o)
+                                        0x173 (size before relaxing)
+ .debug_str     0x0000000000001e95       0x44 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                                        0x1df (size before relaxing)
+
+.debug_loc      0x0000000000000000     0x13f3
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000      0x17a obj/default/lab9_audio_filter.o
+ .debug_loc     0x000000000000017a       0xc6 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_loc     0x0000000000000240       0x97 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_loc     0x00000000000002d7       0x1e c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_loc     0x00000000000002f5      0x954 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_loc     0x0000000000000c49      0x110 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_loc     0x0000000000000d59       0xa5 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_loc     0x0000000000000dfe      0x4ce c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_loc     0x00000000000012cc       0x93 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_loc     0x000000000000135f       0x94 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_alt_sim_info
+                0x0000000000000000       0x10
+ *(.debug_alt_sim_info)
+ .debug_alt_sim_info
+                0x0000000000000000       0x10 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+                0x0000000004020000                __alt_data_end = 0x4020000
+                0x0000000004020000                PROVIDE (__alt_stack_pointer, __alt_data_end)
+                [!provide]                        PROVIDE (__alt_stack_limit, __alt_stack_base)
+                [!provide]                        PROVIDE (__alt_heap_start, end)
+                [!provide]                        PROVIDE (__alt_heap_limit, 0x4020000)
+OUTPUT(Audio_Filter_App.elf elf32-littlenios2)
+
+.debug_ranges   0x0000000000000000      0x280
+ .debug_ranges  0x0000000000000000       0x20 ../Audio_Filter_App_bsp//obj/HAL/src/crt0.o
+ .debug_ranges  0x0000000000000020       0x18 obj/default/lab9_audio_filter.o
+ .debug_ranges  0x0000000000000038       0x18 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_ranges  0x0000000000000050       0x18 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-puts.o)
+ .debug_ranges  0x0000000000000068       0x10 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_ranges  0x0000000000000078       0xc8 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_ranges  0x0000000000000140       0x28 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_ranges  0x0000000000000168       0x10 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_ranges  0x0000000000000178       0x60 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_ranges  0x00000000000001d8       0x28 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_ranges  0x0000000000000200       0x10 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_ranges  0x0000000000000210       0x18 ../Audio_Filter_App_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_ranges  0x0000000000000228       0x30 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_ranges  0x0000000000000258       0x18 ../Audio_Filter_App_bsp/\libhal_bsp.a(alt_instruction_exception_entry.o)
+ .debug_ranges  0x0000000000000270       0x10 c:/intelfpga_lite/18.1/nios2eds/bin/gnu/h-x86_64-mingw32/bin/../lib/gcc/nios2-elf/5.3.0/../../../../../H-x86_64-mingw32/nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)

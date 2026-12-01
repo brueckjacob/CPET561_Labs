@@ -1,0 +1,21 @@
+12:47:24 **** Build of configuration Nios II for project Audio_Filter_App ****
+make all 
+Info: Building ../Audio_Filter_App_bsp/
+C:/intelFPGA_lite/18.1/nios2eds/bin/gnu/H-x86_64-mingw32/bin/make --no-print-directory -C ../Audio_Filter_App_bsp/
+[BSP build complete]
+Info: Compiling lab9_audio_filter.c to obj/default/lab9_audio_filter.o
+nios2-elf-gcc -xc -MP -MMD -c -I../Audio_Filter_App_bsp//HAL/inc -I../Audio_Filter_App_bsp/ -I../Audio_Filter_App_bsp//drivers/inc  -pipe -D__hal__ -DALT_NO_C_PLUS_PLUS -DALT_NO_CLEAN_EXIT -D'exit(a)=_exit(a)' -DALT_NO_EXIT -DALT_NO_INSTRUCTION_EMULATION -DALT_USE_SMALL_DRIVERS -DSMALL_C_LIB -DALT_SINGLE_THREADED    -O2 -g -Wall   -mno-hw-div -mno-hw-mul -mno-hw-mulx -mgpopt=global  -o obj/default/lab9_audio_filter.o lab9_audio_filter.c
+Info: Linking Audio_Filter_App.elf
+nios2-elf-g++  -T'../Audio_Filter_App_bsp//linker.x' -msys-crt0='../Audio_Filter_App_bsp//obj/HAL/src/crt0.o' -msys-lib=hal_bsp -L../Audio_Filter_App_bsp/  -msmallc  -Wl,-Map=Audio_Filter_App.map   -O2 -g -Wall   -mno-hw-div -mno-hw-mul -mno-hw-mulx -mgpopt=global  -o Audio_Filter_App.elf obj/default/lab9_audio_filter.o -lm -msys-lib=m
+nios2-elf-insert Audio_Filter_App.elf --thread_model hal --cpu_name nios2_gen2_0 --qsys true --simulation_enabled false --id 1 --sidp 0x4021060 --timestamp 1796141693 --stderr_dev jtag_uart_0 --stdin_dev jtag_uart_0 --stdout_dev jtag_uart_0 --sopc_system_name nios_system --quartus_project_dir "C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab9" --jdi ../..//output_files/Lab9.jdi --sopcinfo C:/Users/Jacob/Downloads/CPET561_Labs/DE1_SoC_Lab9/software/Audio_Filter_App_bsp/../../nios_system.sopcinfo
+Info: (Audio_Filter_App.elf) 12 KBytes program size (code + initialized data).
+Info:                        50 KBytes free for stack + heap.
+Info: Creating Audio_Filter_App.objdump
+nios2-elf-objdump --disassemble --syms --all-header --source Audio_Filter_App.elf >Audio_Filter_App.objdump
+[Audio_Filter_App build complete]
+12:47:32 **** Incremental Build of configuration Nios II for project Audio_Filter_App ****
+make all 
+Info: Building ../Audio_Filter_App_bsp/
+C:/intelFPGA_lite/18.1/nios2eds/bin/gnu/H-x86_64-mingw32/bin/make --no-print-directory -C ../Audio_Filter_App_bsp/
+[BSP build complete]
+[Audio_Filter_App build complete]

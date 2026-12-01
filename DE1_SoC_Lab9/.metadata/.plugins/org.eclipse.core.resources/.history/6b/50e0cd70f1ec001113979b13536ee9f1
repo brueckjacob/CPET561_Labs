@@ -1,0 +1,159 @@
+/*
+ * WAV play test - opens the .wav file, prints what it finds, and plays it.
+ * No filter, no switches.
+ *
+ * Run with "Debug As > Nios II Hardware" (hostfs needs the debugger).
+ */
+
+#include <stdio.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include "system.h"
+#include "io.h"
+
+/* ---- CHECK THESE NAMES AGAINST YOUR system.h ---- */
+#define AUDIO_BASE    AUDIO_0_BASE
+#define SDRAM_BASE    NEW_SDRAM_CONTROLLER_0_BASE
+
+#define WAV_PATH      "/mnt/host/host/piano2.wav"
+#define MAX_SAMPLES   0x10000          /* mono samples to keep */
+
+/* Audio core register offsets (bytes) */
+#define AUD_CONTROL   0
+#define AUD_FIFOSPACE 4
+#define AUD_LEFT      8
+#define AUD_RIGHT     12
+
+short *samples = (short *) SDRAM_BASE;
+
+
+/* Turn 4 little-endian bytes into a number */
+unsigned int get32(unsigned char *b)
+{
+    return b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24);
+}
+
+/* Turn 2 little-endian bytes into a number */
+unsigned int get16(unsigned char *b)
+{
+    return b[0] | (b[1] << 8);
+}
+
+
+/* Wait for room in both output FIFOs, then send one sample to both sides */
+void play_sample(short s)
+{
+    unsigned int space;
+
+    do {
+        space = IORD_32DIRECT(AUDIO_BASE, AUD_FIFOSPACE);
+    } while (((space >> 24) & 0xFF) == 0 || ((space >> 16) & 0xFF) == 0);
+
+    IOWR_32DIRECT(AUDIO_BASE, AUD_LEFT,  s);
+    IOWR_32DIRECT(AUDIO_BASE, AUD_RIGHT, s);
+}
+
+
+int main(void)
+{
+    int fd, bytes, count, i;
+    unsigned char hdr[12];
+    unsigned char chunk[8];
+    unsigned char fmt[16];
+    unsigned int size;
+    int channels = 0, rate = 0, bits = 0;
+    int found_data = 0;
+    unsigned int space;
+
+    printf("WAV play test\n");
+
+    /* ---------------- Open ---------------- */
+    fd = open(WAV_PATH, O_RDONLY);
+    if (fd < 0) {
+        printf("Could not open %s\n", WAV_PATH);
+        return 1;
+    }
+    printf("Opened %s\n", WAV_PATH);
+
+    /* ---------------- Header ---------------- */
+    /* First 12 bytes should be "RIFF" <size> "WAVE" */
+    read(fd, hdr, 12);
+    printf("Starts with: %c%c%c%c ... %c%c%c%c\n",
+           hdr[0], hdr[1], hdr[2], hdr[3], hdr[8], hdr[9], hdr[10], hdr[11]);
+
+    /* Go through the chunks until we find "data".
+     * (The header is not always 44 bytes - some files have extra chunks.) */
+    while (read(fd, chunk, 8) == 8) {
+        size = get32(chunk + 4);
+        printf("Chunk '%c%c%c%c', %d bytes\n",
+               chunk[0], chunk[1], chunk[2], chunk[3], size);
+
+        if (chunk[0] == 'f' && chunk[1] == 'm' && chunk[2] == 't') {
+            read(fd, fmt, 16);
+            channels = get16(fmt + 2);
+            rate     = get32(fmt + 4);
+            bits     = get16(fmt + 14);
+            if (size > 16) lseek(fd, size - 16, SEEK_CUR);   /* skip rest of fmt */
+        }
+        else if (chunk[0] == 'd' && chunk[1] == 'a' && chunk[2] == 't' && chunk[3] == 'a') {
+            found_data = 1;
+            break;                                           /* audio starts here */
+        }
+        else {
+            lseek(fd, size + (size & 1), SEEK_CUR);          /* skip unknown chunk */
+        }
+    }
+
+    printf("channels %d, rate %d, bits %d\n", channels, rate, bits);
+
+    if (!found_data) {
+        printf("No data chunk found\n");
+        close(fd);
+        return 1;
+    }
+    if (bits != 16) {
+        printf("This test only handles 16-bit audio\n");
+        close(fd);
+        return 1;
+    }
+
+    /* ---------------- Load ---------------- */
+    printf("Loading...\n");
+    count = 0;                                   /* number of 16-bit values read */
+    while (count < MAX_SAMPLES * channels) {
+        bytes = read(fd, &samples[count], (MAX_SAMPLES * channels - count) * 2);
+        if (bytes <= 0) break;
+        count += bytes / 2;
+    }
+    close(fd);
+
+    /* Stereo -> mono: average left and right */
+    if (channels == 2) {
+        count = count / 2;
+        for (i = 0; i < count; i++) {
+            samples[i] = (samples[2*i] + samples[2*i + 1]) / 2;
+        }
+    }
+    printf("Loaded %d samples\n", count);
+
+    /* Print a few samples - should be a mix of small +/- numbers, not all 0 */
+    printf("First samples: ");
+    for (i = 1000; i < 1010 && i < count; i++) printf("%d ", samples[i]);
+    printf("\n");
+
+    /* ---------------- Play ---------------- */
+    IOWR_32DIRECT(AUDIO_BASE, AUD_CONTROL, 0x8);     /* clear output FIFOs */
+    IOWR_32DIRECT(AUDIO_BASE, AUD_CONTROL, 0x0);
+
+    space = IORD_32DIRECT(AUDIO_BASE, AUD_FIFOSPACE);
+    printf("fifospace = 0x%08x\n", space);
+
+    printf("Playing...\n");
+    while (1) {
+        for (i = 0; i < count; i++) {
+            play_sample(samples[i]);
+        }
+    }
+
+    return 0;
+}

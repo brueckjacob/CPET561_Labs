@@ -1,0 +1,132 @@
+/*
+ * Audio test program - no filter, no switches.
+ * Change TEST to pick what to play:
+ *
+ *   TEST 1 : 1 kHz square wave made on the fly   (tests the audio core only)
+ *   TEST 2 : 1 kHz square wave stored in SDRAM    (tests audio core + SDRAM)
+ *   TEST 3 : .wav file loaded into SDRAM          (tests everything incl. file)
+ *
+ * Run with "Debug As > Nios II Hardware" (needed for TEST 3).
+ */
+
+#include <stdio.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include "system.h"
+#include "io.h"
+
+#define TEST          1
+
+/* ---- CHECK THESE NAMES AGAINST YOUR system.h ---- */
+#define AUDIO_BASE    AUDIO_0_BASE
+#define SDRAM_BASE    NEW_SDRAM_CONTROLLER_0_BASE
+
+#define WAV_PATH      "/mnt/host/host/piano2.wav"
+#define MAX_SAMPLES   0x10000      /* mono samples to keep */
+#define HEADER_BYTES  44
+
+/* Audio core register offsets (bytes) */
+#define AUD_CONTROL   0
+#define AUD_FIFOSPACE 4
+#define AUD_LEFT      8
+#define AUD_RIGHT     12
+
+short *samples = (short *) SDRAM_BASE;
+
+
+/* Wait for room in both output FIFOs, then send one sample to both sides */
+void play_sample(short s)
+{
+    unsigned int space;
+
+    do {
+        space = IORD_32DIRECT(AUDIO_BASE, AUD_FIFOSPACE);
+    } while (((space >> 24) & 0xFF) == 0 ||      /* left write space  */
+             ((space >> 16) & 0xFF) == 0);       /* right write space */
+
+    IOWR_32DIRECT(AUDIO_BASE, AUD_LEFT,  s);
+    IOWR_32DIRECT(AUDIO_BASE, AUD_RIGHT, s);
+}
+
+
+/* 1 kHz square wave: 24 samples high, 24 low = 48 samples per cycle at 48 kHz */
+short square_wave(int i)
+{
+    if ((i / 24) % 2) return 8000;
+    else              return -8000;
+}
+
+
+/* Load a 16-bit stereo .wav and average it to mono. Returns sample count. */
+int load_wav(void)
+{
+    int fd, bytes, count, i;
+
+    fd = open(WAV_PATH, O_RDONLY);
+    if (fd < 0) {
+        printf("Could not open %s\n", WAV_PATH);
+        return 0;
+    }
+
+    lseek(fd, HEADER_BYTES, SEEK_SET);
+
+    count = 0;                                   /* count of 16-bit values read */
+    while (count < MAX_SAMPLES * 2) {
+        bytes = read(fd, &samples[count], (MAX_SAMPLES * 2 - count) * 2);
+        if (bytes <= 0) break;
+        count += bytes / 2;
+    }
+    close(fd);
+
+    count = count / 2;                           /* stereo pairs */
+    for (i = 0; i < count; i++) {
+        samples[i] = (samples[2*i] + samples[2*i + 1]) / 2;
+    }
+    return count;
+}
+
+
+int main(void)
+{
+    int i, n;
+    unsigned int space;
+
+    printf("Audio test %d\n", TEST);
+
+    /* Clear output FIFOs */
+    IOWR_32DIRECT(AUDIO_BASE, AUD_CONTROL, 0x8);
+    IOWR_32DIRECT(AUDIO_BASE, AUD_CONTROL, 0x0);
+
+    /* Show FIFO space - left/right write space should be > 0 (usually 128) */
+    space = IORD_32DIRECT(AUDIO_BASE, AUD_FIFOSPACE);
+    printf("fifospace = 0x%08x  (left space %d, right space %d)\n",
+           space, (space >> 24) & 0xFF, (space >> 16) & 0xFF);
+
+#if TEST == 1
+    printf("Playing 1 kHz tone (generated live)\n");
+    i = 0;
+    while (1) {
+        play_sample(square_wave(i));
+        i++;
+    }
+
+#elif TEST == 2
+    n = 48000;                                   /* 1 second */
+    for (i = 0; i < n; i++) samples[i] = square_wave(i);
+    printf("Playing 1 kHz tone from SDRAM\n");
+    while (1) {
+        for (i = 0; i < n; i++) play_sample(samples[i]);
+    }
+
+#else
+    printf("Loading %s ...\n", WAV_PATH);
+    n = load_wav();
+    printf("Loaded %d samples\n", n);
+    if (n == 0) return 1;
+    while (1) {
+        for (i = 0; i < n; i++) play_sample(samples[i]);
+    }
+#endif
+
+    return 0;
+}

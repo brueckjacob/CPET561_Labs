@@ -1,0 +1,110 @@
+#include <stdio.h>
+#include "system.h"
+#include "sys/alt_irq.h"
+
+#define FILTER_BASE   AUDIO_FILTER_IP_0_BASE
+#define SW_PIO_BASE   SW_BASE
+#define SW_PIO_IRQ    SW_IRQ
+#define SW_PIO_IC_ID  SW_IRQ_INTERRUPT_CONTROLLER_ID
+#define AUDIO_BASE    AUDIO_0_BASE
+#define SDRAM_BASE    NEW_SDRAM_CONTROLLER_0_BASE
+
+#define WAV_PATH      "/host/piano2.wav"
+#define MAX_SAMPLES   0x80000
+#define HEADER_BYTES  44
+
+volatile unsigned short *filter = (unsigned short *) FILTER_BASE;
+
+/*  Switch PIO regs */
+volatile unsigned int *sw_data      = (unsigned int *) (SW_PIO_BASE + 0);
+volatile unsigned int *sw_irq_mask  = (unsigned int *) (SW_PIO_BASE + 8);
+volatile unsigned int *sw_edge_cap  = (unsigned int *) (SW_PIO_BASE + 12);
+
+/*  Audio regs  */
+volatile unsigned int *audio_control    = (unsigned int *) (AUDIO_BASE + 0);
+volatile unsigned int *audio_fifospace  = (unsigned int *) (AUDIO_BASE + 4);
+volatile unsigned int *audio_left       = (unsigned int *) (AUDIO_BASE + 8);
+volatile unsigned int *audio_right      = (unsigned int *) (AUDIO_BASE + 12);
+
+short *samples = (short *) SDRAM_BASE;
+
+volatile int mode = 0;
+
+void set_mode(void)
+{
+  int sw = *sw_data;
+  
+  if (sw & 0x1) {
+    mode = 1;
+    filter[1] = 0;
+    printf("Low pass\n");
+  }
+  else if (sw & 0x2) {
+    mode = 2;
+    filter[1] = 1;
+    printf("High pass\n");
+  }
+  else {
+    mode = 0;
+    printf("No filter\n");
+  }
+}
+
+void switch_isr(void *context)
+{
+  *sw_edge_cap = 0xFF;
+  set_mode();
+}
+
+int main(void)
+{
+  FILE *fp;
+  int num_samples;
+  int i;
+  short in, out;
+  
+  /* Load wav into SDRAM*/
+  fp = fopen(WAV_PATH, "rb");
+  if (fp == NULL) {
+    printf("Could not open %s\n", WAV_PATH);
+    return 1;
+  }
+  
+  fseek(fp, HEADER_BYTES, SEEK_SET);
+  num_samples = fread(samples, 2, MAX_SAMPLES, fp);
+  fclose(fp);
+  printf("Loaded %d samples\n", num_samples);
+  
+  *sw_edge_cap = 0xFF;
+  *sw_irq_mask = 0x3;
+  alt_ic_isr_register(SW_PIO_IC_ID, SW_PIO_IRQ, switch_isr, NULL, NULL);
+  set_mode();
+  
+  *audio_control = 0x8;
+  *audio_control = 0x0;
+  
+  /* Play forever */
+  while(1) {
+    for (i = 0; i < num_samples; i++) {
+      in = samples[i];
+      
+      if (mode == 0) {
+        out = in;
+      }
+      else {
+        filter[0] = in;
+        out = filter[0];
+      }
+      
+      while (((*audio_fifospace >> 24) & 0xFF) == 0 ||
+             ((*audio_fifospace >> 16) & 0xFF) == 0) {
+             }
+             
+             *audio_left  = out;
+             *sudio_right = out;
+    }
+  }
+  
+  return 0;
+}
+  
